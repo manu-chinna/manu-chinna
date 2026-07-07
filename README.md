@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Manohar
 
-<!--
-**manu-chinna/manu-chinna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💫 About Me
+- 🎓 Student
+- 💻 Interested in Python and Software Development
+- 🌱 Currently learning Python, Git & GitHub
+- 🚀 Passionate about coding and technology
 
-Here are some ideas to get you started:
+## 🛠 Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Python
+- Data Structures
+- Git & GitHub
+
+## 📫 Connect with Me
+- GitHub: https://github.com/yourusername
+
+---
+⭐ Thanks for visiting my profile!
